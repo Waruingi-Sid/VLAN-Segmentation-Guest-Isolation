@@ -1,6 +1,6 @@
 # Enterprise VLAN Segmentation & Guest Isolation Architecture
 
-![Secret Scan](https://github.com)
+![Secret Scan](https://github.com/Waruingi-Sid/VLAN-Segmentation-Guest-Isolation/actions/workflows/secret-scan.yml/badge.svg)
 
 A production multi-VLAN network segmentation, 802.1Q trunking, and zero-trust firewall policy blueprint designed for multi-office enterprise and hospitality environments using **Sophos Firewall**, **TP-Link Omada SDN**, and **D-Link Layer 2 switching**.
 
