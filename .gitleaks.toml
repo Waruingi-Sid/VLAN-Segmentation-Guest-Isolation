@@ -1,0 +1,4 @@
+title = "VLAN-Segmentation-Guest-Isolation Secret Scan Config"
+
+[extend]
+useDefault = true
